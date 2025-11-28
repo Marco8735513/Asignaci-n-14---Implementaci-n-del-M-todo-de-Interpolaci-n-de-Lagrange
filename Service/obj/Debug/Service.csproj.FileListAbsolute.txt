@@ -1,0 +1,6 @@
+C:\Users\marco\source\repos\asignacion14_00000253313\Service\bin\Debug\Service.dll
+C:\Users\marco\source\repos\asignacion14_00000253313\Service\bin\Debug\Service.pdb
+C:\Users\marco\source\repos\asignacion14_00000253313\Service\obj\Debug\Service.csproj.AssemblyReference.cache
+C:\Users\marco\source\repos\asignacion14_00000253313\Service\obj\Debug\Service.csproj.CoreCompileInputs.cache
+C:\Users\marco\source\repos\asignacion14_00000253313\Service\obj\Debug\Service.dll
+C:\Users\marco\source\repos\asignacion14_00000253313\Service\obj\Debug\Service.pdb

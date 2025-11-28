@@ -1,0 +1,13 @@
+C:\Users\marco\source\repos\asignacion14_00000253313\asignacion14_00000253313\bin\Debug\asignacion14_00000253313.exe.config
+C:\Users\marco\source\repos\asignacion14_00000253313\asignacion14_00000253313\bin\Debug\asignacion14_00000253313.exe
+C:\Users\marco\source\repos\asignacion14_00000253313\asignacion14_00000253313\bin\Debug\asignacion14_00000253313.pdb
+C:\Users\marco\source\repos\asignacion14_00000253313\asignacion14_00000253313\bin\Debug\Service.dll
+C:\Users\marco\source\repos\asignacion14_00000253313\asignacion14_00000253313\bin\Debug\Service.pdb
+C:\Users\marco\source\repos\asignacion14_00000253313\asignacion14_00000253313\obj\Debug\asignacion14_00000253313.csproj.AssemblyReference.cache
+C:\Users\marco\source\repos\asignacion14_00000253313\asignacion14_00000253313\obj\Debug\asignacion14_00000253313.Form1.resources
+C:\Users\marco\source\repos\asignacion14_00000253313\asignacion14_00000253313\obj\Debug\asignacion14_00000253313.Properties.Resources.resources
+C:\Users\marco\source\repos\asignacion14_00000253313\asignacion14_00000253313\obj\Debug\asignacion14_00000253313.csproj.GenerateResource.cache
+C:\Users\marco\source\repos\asignacion14_00000253313\asignacion14_00000253313\obj\Debug\asignacion14_00000253313.csproj.CoreCompileInputs.cache
+C:\Users\marco\source\repos\asignacion14_00000253313\asignacion14_00000253313\obj\Debug\asignaci.5863105B.Up2Date
+C:\Users\marco\source\repos\asignacion14_00000253313\asignacion14_00000253313\obj\Debug\asignacion14_00000253313.exe
+C:\Users\marco\source\repos\asignacion14_00000253313\asignacion14_00000253313\obj\Debug\asignacion14_00000253313.pdb
